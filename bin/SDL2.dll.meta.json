@@ -1,7 +1,7 @@
 {
   "original_name": "SDL2.dll",
   "relative_hint": "SDL2.dll",
-  "sha256": "423a6e91eaf01dce82f45f82eaeaa52a78a6eacdecad3edb413eb8c63b8490d1",
+  "sha256": "6f0e80ce9c26cb26aaba0c5b74a079b97c92dc44cbbdaf99b57f651c5a027fd7",
   "size": 692048,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }
