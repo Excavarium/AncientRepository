@@ -1,7 +1,7 @@
 {
   "original_name": "libGLESv2.dll",
   "relative_hint": "libGLESv2.dll",
-  "sha256": "1ccc5d60b42edea7688cb7e6d97f14c62506d6cb3551345cc5d12ab26a0eeb31",
+  "sha256": "3ee3662f18cd77e804cf38d67c741dc46973def658874953a7b8472dc350a92e",
   "size": 870736,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }

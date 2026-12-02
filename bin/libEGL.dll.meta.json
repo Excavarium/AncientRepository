@@ -1,7 +1,7 @@
 {
   "original_name": "libEGL.dll",
   "relative_hint": "libEGL.dll",
-  "sha256": "25dbea2c7f167643341d513dbd216de7b454ae6cfe7cba52cfe149f525fc3263",
+  "sha256": "b8acd084da89227dbc6d01a1f92689322abe8dbf0715719bc24a3e1e48418c68",
   "size": 110928,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }

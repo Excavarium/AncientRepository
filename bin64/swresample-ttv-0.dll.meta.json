@@ -1,7 +1,7 @@
 {
   "original_name": "swresample-ttv-0.dll",
   "relative_hint": "swresample-ttv-0.dll",
-  "sha256": "87059923b2aac402093b0defd77de534a4dd500347842b463b94e9ab06f4aedd",
+  "sha256": "79e191b6ccc8bdc90ec1fb447fa1e6686406312c149daf6eaf05c4706005f193",
   "size": 376800,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }
