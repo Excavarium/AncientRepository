@@ -1,7 +1,7 @@
 {
   "original_name": "fmodex.dll",
   "relative_hint": "fmodex.dll",
-  "sha256": "aa83a8f8146fe18e4f3e06c6717508e6229748d1bee22c76be40ef2d7ac05f0d",
+  "sha256": "ccf4c885ca3aedc9058e145ff971e6a079d88eda3564915cb76157802060af4b",
   "size": 1282384,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }
