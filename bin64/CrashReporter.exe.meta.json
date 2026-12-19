@@ -1,7 +1,7 @@
 {
   "original_name": "CrashReporter.exe",
   "relative_hint": "CrashReporter.exe",
-  "sha256": "29a982361da4d1445a97270e416d16c3379dfa130ca85c94798209c32f9a179c",
+  "sha256": "4e6f33e1a1fc4807517b319c5fcc5e9255707cb47f401ffbc8c682f08bbf1760",
   "size": 2331984,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }

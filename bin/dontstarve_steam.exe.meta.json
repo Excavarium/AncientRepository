@@ -1,7 +1,7 @@
 {
   "original_name": "dontstarve_steam.exe",
   "relative_hint": "dontstarve_steam.exe",
-  "sha256": "775b6f4046967f90e94c249abb2261593904d840d8d564f2c1c045f8074a7f92",
+  "sha256": "327905c7fd478b0c419b665ac181edce9dd3acb0a0983c297a05457b888f5fee",
   "size": 5555024,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }
