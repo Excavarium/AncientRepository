@@ -1,7 +1,7 @@
 {
   "original_name": "avutil-ttv-51.dll",
   "relative_hint": "avutil-ttv-51.dll",
-  "sha256": "95a72be5d561f1bcfb3d908bb0bcfea06f8d7b11895aaf2a20af4523b34e54a7",
+  "sha256": "ac0bd3152a91802124c1d65c1fdf271705f0535c7924655292761440865a75b3",
   "size": 262032,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }
