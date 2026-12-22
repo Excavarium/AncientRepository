@@ -1,7 +1,7 @@
 {
   "original_name": "dontstarve_dedicated_server_nullrenderer_x64.exe",
   "relative_hint": "dontstarve_dedicated_server_nullrenderer_x64.exe",
-  "sha256": "8b7b9ece190ac168a1a8f101da396ad1449f9a41530c6269b531b57e4f147e21",
-  "size": 6576464,
+  "sha256": "c6c5c4af436d1772a2e3a0405258ded3690e31c8c31a96657a77b03013bbf4ce",
+  "size": 6590288,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }
