@@ -1,7 +1,7 @@
 {
   "original_name": "fmod_event.dll",
   "relative_hint": "fmod_event.dll",
-  "sha256": "4325437b3c01855ead241cf7ec37c6bfa12a320bc15488e9828b16d2c1ddffad",
+  "sha256": "f691adafbd2ba7b2a0260d11e529dd850d119889834eda6c58239a408f1001a6",
   "size": 436048,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }

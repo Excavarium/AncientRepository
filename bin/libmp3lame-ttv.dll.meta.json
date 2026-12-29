@@ -1,7 +1,7 @@
 {
   "original_name": "libmp3lame-ttv.dll",
   "relative_hint": "libmp3lame-ttv.dll",
-  "sha256": "3179e9aa7a2072462286e5b0fe174dbdcb7eb855521372df2e074f4d18ce0e68",
+  "sha256": "694588eaad0e87d597ea96882c84acc91a7e1c82befcfa26dbd8a3062570bd97",
   "size": 410512,
   "note": "Binary stripped from AncientRepository; hash retained for change detection."
 }
